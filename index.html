@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Weather Forecaster </title>
+        <link rel="stylesheet" href="style.css">      
+    </head>
+    <body> 
+        <main class="container">
+            <h1>Weather Forecaster⋆☀︎☁︎⋆ </h1>
+            <p>Get accurate weather forecasts for your location!</p>
+            <form id="weather-form">
+                <input id="location-input" type="text" placeholder="Enter your city name right here.." required>
+                <button type="submit">Get the Forecast</button>
+            </form>
+            <p id="weather-status" class="status"></p>
+           <section id="current-weather" class="weather-header">
+         <div>
+    <h2 id="city-name">City name </h2>
+    <p id="temperature">--°C</p>
+    <p id="condition">Condition</p>
+  </div>
+  <div class="weather-stats">
+    <p>Precipitation: <span id="precip">--%</span></p>
+    <p>Humidity: <span id="humidity">--%</span></p>
+    <p>Wind: <span id="wind">-- km/h</span></p>
+  </div>
+</section>
+<div class="graph-tabs">
+  <button type="button" class="tab active" data-tab="temp">Temperature</button>
+  <button type="button" class="tab" data-tab="precip">Precipitation</button>
+  <button type="button" class="tab" data-tab="wind">Wind</button>
+</div>
+<section class="graph-area">
+  <svg id="weather-graph" viewBox="0 0 680 180"></svg>
+</section>
+<section id="forecast" class="forecast-row">
+  <div id="forecast-cards" class="daily-strip"></div>
+</section>
+        </main>
+    </body>
+</html>
+
+
+
+
+
+
