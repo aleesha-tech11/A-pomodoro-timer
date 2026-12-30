@@ -14,7 +14,7 @@ body {
     color: #7f3dbd #5b3b75 #353563;
     padding: 40x;
     background-color: transparent;
-    font-size: 5rem;
+    font-size: 4rem;
 }
 #stopwatch-timer {
     color: #0f0e0d;
@@ -45,4 +45,21 @@ body {
 .hidden {
     display: none;
 }
-
+#pomodoro-timer button ,
+#stopwatch-timer button {
+    background: linear-gradient(180deg, #1f1b3a 1%, #5b3b75 60% , #353563 50%);
+    cursor: pointer;
+    border-radius: 10px;
+    padding: 10px;
+    margin:  10px;
+}
+#pomodoro-start,
+#stopwatch-start,
+#pomodoro-pause,
+#stopwatch-pause,
+#pomodoro-stop,
+#stopwatch-stop {
+    background-color: transparent;
+    color: #f3e8ff;
+    border: 1px solid rgba(0, 0, 0, 0.45);
+}
