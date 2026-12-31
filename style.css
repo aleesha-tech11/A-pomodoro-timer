@@ -63,3 +63,39 @@ body {
     color: #f3e8ff;
     border: 1px solid rgba(0, 0, 0, 0.45);
 }
+.sparkles {
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+}
+.sparkle {
+      position: absolute;
+      height: auto;
+      opacity: 0.7;
+      animation: twinkle 3.5s ease-in-out infinite alternate;
+    }
+    .s1 {
+      top: 10%;
+      left: 8%;
+      width: 90px;
+      transform: rotate(-12deg);
+      animation-duration: 3.2s;
+    }
+    .s2 {
+      top: 16%;
+      right: 10%;
+      width: 110px;
+      opacity: 0.55;
+      transform: rotate(18deg);
+      animation-duration: 4.1s;
+    }
+    @keyframes twinkle {
+      from {
+        opacity: 0.35;
+        transform: scale(0.95);
+      }
+      to {
+        opacity: 0.85;
+        transform: scale(1.06);
+      }
+    }
